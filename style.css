@@ -1,0 +1,144 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 25px;
+    font-size: 14px;
+}
+
+.header a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #202124;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+}
+
+.apps {
+    margin-right: 15px;
+    font-size: 16px;
+}
+
+.login {
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+/* Main */
+.main {
+    text-align: center;
+    margin-top: 60px;
+}
+
+/* Cambiar tamaño*/
+.logo {
+    width: 440px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    width: 620px;
+    padding: 8px 15px;
+    margin: 0 auto;
+    border-radius: 30px;
+    border: 1px solid #dfe1e5;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.logos-search {
+    margin-right: 10px;
+    color: gray;
+}
+
+.logo-apps {
+    margin-right: 10px;
+    color: gray;
+}
+
+.search-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ai {
+    border: 1px solid #dfe1e5;
+    background: f8f9fa;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+/* Botones */
+.buttons {
+    margin-top: 25px;
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 10px 16px;
+    border: none;
+    background: #f8f9fa;
+}
+
+/* Texto */
+.texto {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.texto a {
+    margin-left: 5px;
+    color: blue;
+    text-decoration: none;
+}
+
+/* Footer */
+.footer {
+    background: #f2f2f2;
+    font-size: 14px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+
+.pais {
+    padding: 10px 25px;
+    border-bottom: 1px solid #add;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 25px;
+}
+
+.footer a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #555;
+}
